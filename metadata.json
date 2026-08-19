@@ -1,0 +1,6 @@
+{
+  "name": "运筹学灵敏度分析与参数演化实验室",
+  "description": "专业级线性规划灵敏度分析与参数演化交互实验室，提供基逆矩阵代数推导、2D可行域等值线平滑动画、四大灵敏度变动分析与对偶单纯形续解、分段线性参数演播、六大经典案例、Python代码引擎及Gemini AI智能诊断。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
